@@ -172,3 +172,6 @@ body { overflow-x: clip; }
   .tool-family { grid-template-columns: 1fr; gap: .8rem; }
   .tool-family ul { gap: .85rem 1.25rem; }
 }
+
+.tools-context { max-width: 64ch; margin: -.6rem 0 1.5rem; color: var(--muted); }
+.extra-mark { background-image: url("./assets/tools/daily-platforms.webp"); }
