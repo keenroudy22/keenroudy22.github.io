@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://keenroudy.com/">
   <link rel="icon" href="./assets/photos/kinnon-portrait.jpg?v=square1" type="image/jpeg">
   <link rel="apple-touch-icon" href="./assets/photos/kinnon-portrait.jpg?v=square1">
-  <link rel="stylesheet" href="./styles.css?v=network6">
+  <link rel="stylesheet" href="./styles.css?v=mac7">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kinnon Roudebush">
   <meta property="og:title" content="Kinnon Roudebush | IT Implementation &amp; Product Delivery">
@@ -39,39 +39,23 @@
       <div class="intro-copy">
         <div class="byline"><div class="avatar"><img src="./assets/photos/kinnon-portrait.jpg?v=square1" width="512" height="512" alt="Kinnon Roudebush"></div><div><strong>Client Transition Engineer</strong><span>Harbor IT · Noblesville, IN</span></div></div>
         <h1 id="hero-heading">Kinnon<br>Roudebush<span>.</span></h1>
-        <p class="intro-text">I like figuring out how things work. At Harbor IT, that means getting to know a client’s network before we move them over. At home, it usually starts with “I wonder if I can build that.”</p>
+        <p class="intro-text">I help businesses switch IT providers at Harbor IT. The tech I get especially excited about? Apple devices and mobile device management. I like figuring out what it takes for someone to open a new Mac and get straight to work.</p>
         <div class="actions"><a class="button primary" href="./assets/resume/Kinnon-Roudebush-Resume.pdf?v=16c738893ee07e88" download>Download résumé ↓</a><a class="intro-link" href="#approach">My work ↘</a></div>
       </div>
-      <figure class="signal-lab" data-layer="wifi">
-        <svg viewBox="0 0 500 350" role="img" aria-label="Exploded network diagram with a wireless access point, switch, and gateway">
-          <defs>
-            <pattern id="bench-grid" width="28" height="16" patternUnits="userSpaceOnUse"><path d="M0 0l28 16m0-16L0 16" fill="none" stroke="#abc4d0" stroke-opacity=".13" stroke-width=".7"/></pattern>
-            <radialGradient id="bench-fade"><stop offset="0" stop-color="white"/><stop offset=".6" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient>
-            <mask id="bench-mask"><ellipse cx="248" cy="270" rx="245" ry="78" fill="url(#bench-fade)"/></mask>
-          </defs>
-          <rect x="0" y="188" width="500" height="158" fill="url(#bench-grid)" mask="url(#bench-mask)"/>
-          <g stroke="#91c8ce" stroke-dasharray="3 6" fill="none"><path d="M160 99v146m174-146v146M245 140v156"/></g>
-          <g class="hardware gateway">
-            <path class="face" d="m123 240 108-61 143 77-110 62Z"/><path class="edge" d="m123 240 141 78 110-62v12l-110 63-141-78Z"/>
-            <path d="m162 239 58-33m-48 39 59-33m-48 39 58-33" class="vents"/>
-            <circle cx="282" cy="315" r="3" class="led"/>
-          </g>
-          <g class="hardware switch">
-            <path class="face" d="m120 169 108-58 150 78-111 62Z"/><path class="edge" d="m120 169 147 82 111-62v18l-111 62-147-82Z"/>
-            <g transform="matrix(1,.55,0,1,130,180)" fill="#0b1820" stroke="#74a2b1" stroke-width="1.3"><rect x="0" y="0" width="12" height="8"/><rect x="16" y="0" width="12" height="8"/><rect x="32" y="0" width="12" height="8"/><rect x="48" y="0" width="12" height="8"/><rect x="64" y="0" width="12" height="8"/><rect x="80" y="0" width="12" height="8"/><rect x="96" y="0" width="12" height="8"/><rect x="112" y="0" width="12" height="8"/></g>
-            <path d="m186 161 40-22m-29 28 40-22m-29 28 40-22" class="vents"/>
-          </g>
-          <g class="hardware wifi">
-            <path class="edge" d="M157 97a91 42 0 1 0 182 0v10a91 42 0 1 1-182 0Z"/>
-            <ellipse class="face" cx="248" cy="97" rx="91" ry="42"/><ellipse cx="248" cy="96" rx="47" ry="21" class="vents"/>
-            <ellipse cx="248" cy="96" rx="10" ry="4" class="led"/>
-            <g fill="none" stroke="currentColor" stroke-width="2"><path d="M224 70q24-20 48 0m-40 6q16-13 32 0m-23 6q7-6 14 0"/></g>
-          </g>
-        </svg>
-        <figcaption>
-          <div class="lab-title">Inside a network</div>
-          <div class="layer-controls" hidden aria-label="Explore network hardware"><button type="button" data-layer="wifi" aria-pressed="true">Wi-Fi</button><button type="button" data-layer="switch" aria-pressed="false">Switch</button><button type="button" data-layer="gateway" aria-pressed="false">Gateway</button></div>
-          <p class="layer-note" aria-live="polite">An access point connects wireless devices to the local network.</p>
+      <figure class="mac-demo" aria-label="Interactive Mac setup demo">
+        <div class="mac-display">
+          <div class="mac-screen" data-stage="hello">
+            <div class="mac-glass" aria-hidden="true"></div>
+            <div class="mac-content" aria-live="polite">
+              <span class="mac-greeting" lang="en">hello</span>
+              <p class="mac-message">A fresh Mac.</p>
+            </div>
+          </div>
+        </div>
+        <div class="mac-foot" aria-hidden="true"></div>
+        <figcaption><strong>Mac setup playground</strong>
+          <p>Take a Mac from its first hello to a managed device.</p>
+          <button class="mac-action" type="button" hidden>Start setup <span aria-hidden="true">→</span></button>
         </figcaption>
       </figure>
     </section>
@@ -144,6 +128,6 @@
     <section class="contact-section section wrap" id="contact" aria-labelledby="contact-heading"><p class="eyebrow">Get in touch</p><h2 id="contact-heading">Let’s talk technology.<br><span class="muted">Or what comes next.</span></h2><p>If you’re hiring for IT implementation, client onboarding, or service delivery, I’d be happy to talk.</p><div class="contact-row"><a class="email-link" href="mailto:kar@keenroudy.com">kar@keenroudy.com</a><button class="copy-email" type="button" hidden>Copy email</button><span id="copy-status" role="status" aria-live="polite"></span></div><div class="contact-links"><a href="https://www.linkedin.com/in/kinnonroudebush" target="_blank" rel="noopener">LinkedIn</a><a href="./assets/resume/Kinnon-Roudebush-Resume.pdf?v=16c738893ee07e88" download>Download resume</a></div></section>
   </main>
   <footer class="wrap footer"><a class="brand" href="#top"><span>Kinnon Roudebush</span></a><p>© <span id="year">2026</span> · Noblesville, Indiana</p><a href="#top">Back to top</a></footer>
-  <script src="./script.js?v=network6" defer></script>
+  <script src="./script.js?v=mac7" defer></script>
 </body>
 </html>

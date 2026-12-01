@@ -136,36 +136,45 @@ body { overflow-x: clip; }
 
 .hero::before { background: radial-gradient(ellipse at 74% 48%, #233f4a, #162e34 56%, #102527); }
 .avatar { width: clamp(122px,12vw,170px); height: clamp(122px,12vw,170px); flex: none; }
-.signal-lab { min-width: 0; color: #f8f3dd; align-self: center; }
-.signal-lab svg { width: 100%; max-height: 370px; display: block; }
-.signal-lab figcaption { width: min(90%, 400px); margin: 0 auto; }
-.lab-title { font-weight: 600; font-size: 1.25rem; }
-.hardware { color: #a5c7cd; }
-.hardware .face { fill: #354c57; stroke: currentColor; }
-.hardware .edge { fill: #172e39; stroke: currentColor; }
-.hardware .vents { fill: none; stroke: currentColor; stroke-width: 1.5; }
-.hardware .led { fill: currentColor; }
-.signal-lab[data-layer="wifi"] .wifi,
-.signal-lab[data-layer="switch"] .switch,
-.signal-lab[data-layer="gateway"] .gateway { color: #ffb783; transform: translateY(-4px); }
-.signal-lab[data-layer="wifi"] .wifi .face,
-.signal-lab[data-layer="switch"] .switch .face,
-.signal-lab[data-layer="gateway"] .gateway .face { fill: #655249; }
-@media(prefers-reduced-motion:no-preference) { .hardware { transition: transform .24s, color .24s; } }
-.layer-controls { display: flex; gap: 1.1rem; margin: .2rem 0 .4rem; }
-.layer-controls[hidden] { display: none; }
-.layer-controls button { background: none; border: 0; border-bottom: 2px solid transparent; padding: .55rem .1rem; color: #d0e2e2; }
-.layer-controls button[aria-pressed="true"] { color: #ffc392; border-color: currentColor; }
-.layer-note { color: #e0ebec; font-size: 1rem; min-height: 3.3em; }
 .featured-project { grid-template-columns: minmax(0,1fr) minmax(0,.95fr); align-items: center; }
 .featured-project .range { width: 100%; background: radial-gradient(ellipse, #244839, transparent 70%); }
 .featured-project .range-controls { font-size: .96rem; }
 .featured-project .readout span { font-size: .96rem; }
 @media(max-width:760px) {
   .featured-project { grid-template-columns: 1fr; }
-  .signal-lab { width: min(100%, 480px); justify-self: center; }
-  .signal-lab svg { max-height: 250px; }
-  .signal-lab figcaption { width: 100%; }
   .avatar { width: 122px; height: 122px; }
   .featured-project .range { max-width: 480px; }
 }
+
+.mac-demo { align-self: center; justify-self: center; width: min(96%, 535px); margin: 0; }
+.mac-display {
+  position: relative; padding: 7px; background: #191c24; border: 1px solid #96a4ac;
+  border-radius: 18px 18px 5px 5px; box-shadow: 0 18px 40px #07141b50;
+}
+.mac-screen {
+  position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 1.58;
+  display: grid; place-items: center; border-radius: 11px 11px 2px 2px;
+  background: linear-gradient(132deg,#262450,#55468d 43%,#ef987e 76%,#f9be8c);
+}
+.mac-glass, .mac-glass::before, .mac-glass::after {
+  position: absolute; content: ""; pointer-events: none; z-index: -1;
+  width: 135%; height: 85%; left: -30%; top: 49%; border-radius: 50%;
+  background: linear-gradient(155deg,#ffb696,#f18498 38%,#554a8a 75%); transform: rotate(-29deg);
+  box-shadow: inset 0 2px 4px #ffddc788;
+}
+.mac-glass::before { width: 112%; height: 90%; top: 30%; left: 6%; transform: rotate(11deg); background: linear-gradient(140deg,#b7bbfb,#6866ae 45%,#273759); }
+.mac-glass::after { top: 71%; left: 28%; background: #34456a; }
+.mac-screen[data-stage="ready"] { background: linear-gradient(135deg,#1d4556,#527e80 50%,#c7a783); }
+.mac-content { text-align: center; padding: 1rem; border-radius: 12px; color: white; text-shadow: 0 2px 12px #30284f; }
+.mac-greeting { display: block; font: italic clamp(4rem,8vw,7.5rem)/1 Georgia,serif; letter-spacing: -.085em; }
+.mac-screen:not([data-stage="hello"]) .mac-greeting { font: 600 clamp(1.65rem,3.6vw,3.2rem)/1.1 "Segoe UI",sans-serif; letter-spacing: -.04em; }
+.mac-screen:not([data-stage="hello"]) .mac-content { background: #22253bdc; margin-inline: 1rem; }
+.mac-message { color: white; font-size: 1rem; margin: .6rem auto 0; max-width: 32ch; }
+.mac-foot { height: 9px; margin-inline: -2%; border-radius: 2px 2px 60% 60%; background: linear-gradient(#c8cdd2,#73818d); }
+.mac-demo figcaption { padding: 1.25rem 0 0; text-align: center; }
+.mac-demo figcaption strong { font-size: 1.2rem; }
+.mac-demo figcaption p { color: #d3e0df; margin: .3rem 0 .6rem; }
+.mac-action { padding: .55rem 1rem; background: #faaf82; color: #1e2528; border: 0; border-radius: 6px; font-weight: 600; }
+.mac-action:hover { background: #ffd0ad; }
+@media(max-width:760px) { .mac-demo { margin-top: 1.2rem; } }
+@media(max-width:400px) { .mac-screen { min-height: 205px; } .mac-screen:not([data-stage="hello"]) .mac-content { margin-inline: .4rem; padding: .7rem; } }

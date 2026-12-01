@@ -81,20 +81,21 @@ terrain.addEventListener("click", event => {
   aimAt(Math.max(18, Math.min(502, point.x)), Math.max(18, Math.min(442, point.y)));
 });
 
-const networkLab = document.querySelector(".signal-lab");
-const layerControls = networkLab.querySelector(".layer-controls");
-const layerNotes = {
-  wifi: "An access point connects wireless devices to the local network.",
-  switch: "A switch carries traffic between wired devices on the same local network.",
-  gateway: "The gateway routes traffic from the local network to other networks, including the internet."
-};
-layerControls.hidden = false;
-layerControls.addEventListener("click", event => {
-  const selected = event.target.closest("button[data-layer]");
-  if (!selected) return;
-  networkLab.dataset.layer = selected.dataset.layer;
-  networkLab.querySelector(".layer-note").textContent = layerNotes[selected.dataset.layer];
-  layerControls.querySelectorAll("button").forEach(button => {
-    button.setAttribute("aria-pressed", String(button === selected));
-  });
+const mac = document.querySelector(".mac-demo");
+const setupButton = mac.querySelector(".mac-action");
+const setupSteps = [
+  { stage: "hello", title: "hello", message: "A fresh Mac.", action: "Start setup" },
+  { stage: "enroll", title: "Remote management", message: "This sample Mac is assigned to an organization. Enroll it to receive its settings.", action: "Enroll demo Mac" },
+  { stage: "profile", title: "Work profile", message: "The demo profile sets up work Wi-Fi and a screen lock.", action: "Apply profile" },
+  { stage: "ready", title: "You’re all set.", message: "Work Wi-Fi configured. Screen lock enabled.", action: "Try again" }
+];
+let setupStep = 0;
+setupButton.hidden = false;
+setupButton.addEventListener("click", () => {
+  setupStep = (setupStep + 1) % setupSteps.length;
+  const step = setupSteps[setupStep];
+  mac.querySelector(".mac-screen").dataset.stage = step.stage;
+  mac.querySelector(".mac-greeting").textContent = step.title;
+  mac.querySelector(".mac-message").textContent = step.message;
+  setupButton.textContent = step.action + " →";
 });
