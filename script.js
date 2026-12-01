@@ -7,36 +7,6 @@ nav.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMe
 document.addEventListener("keydown", event => { if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") { closeMenu(); menu.focus(); } });
 document.querySelector("#year").textContent = new Date().getFullYear();
 
-// Progressive enhancement: every stage remains readable without JavaScript.
-const tablist = document.querySelector(".workflow-tabs");
-const tabs = [...tablist.querySelectorAll("button")];
-tablist.setAttribute("role", "tablist");
-tablist.setAttribute("aria-label", "How I manage a client transition");
-function selectStage(selected, focus = false) {
-  tabs.forEach(tab => {
-    const active = tab === selected;
-    tab.setAttribute("aria-selected", String(active));
-    tab.tabIndex = active ? 0 : -1;
-    tab.classList.toggle("active", active);
-    document.querySelector(`#panel-${tab.dataset.stage}`).hidden = !active;
-  });
-  if (focus) selected.focus();
-}
-tabs.forEach((tab, index) => {
-  const panel = document.querySelector(`#panel-${tab.dataset.stage}`);
-  tab.setAttribute("role", "tab"); tab.setAttribute("aria-controls", panel.id);
-  panel.setAttribute("role", "tabpanel"); panel.setAttribute("aria-labelledby", tab.id); panel.tabIndex = 0;
-  tab.addEventListener("click", () => selectStage(tab));
-  tab.addEventListener("keydown", event => {
-    let next;
-    if (["ArrowRight", "ArrowDown"].includes(event.key)) next = (index + 1) % tabs.length;
-    if (["ArrowLeft", "ArrowUp"].includes(event.key)) next = (index - 1 + tabs.length) % tabs.length;
-    if (event.key === "Home") next = 0;
-    if (event.key === "End") next = tabs.length - 1;
-    if (next !== undefined) { event.preventDefault(); selectStage(tabs[next], true); }
-  });
-});
-selectStage(tabs[0]);
 const copyButton = document.querySelector(".copy-email");
 if (navigator.clipboard && window.isSecureContext) {
   copyButton.hidden = false;
@@ -79,23 +49,4 @@ terrain.addEventListener("click", event => {
   if (!matrix) return;
   const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
   aimAt(Math.max(18, Math.min(502, point.x)), Math.max(18, Math.min(442, point.y)));
-});
-
-const mac = document.querySelector(".mac-demo");
-const setupButton = mac.querySelector(".mac-action");
-const setupSteps = [
-  { stage: "hello", title: "hello", message: "A fresh Mac.", action: "Start setup" },
-  { stage: "enroll", title: "Remote management", message: "This sample Mac is assigned to an organization. Enroll it to receive its settings.", action: "Enroll demo Mac" },
-  { stage: "profile", title: "Work profile", message: "The demo profile sets up work Wi-Fi and a screen lock.", action: "Apply profile" },
-  { stage: "ready", title: "You’re all set.", message: "Work Wi-Fi configured. Screen lock enabled.", action: "Try again" }
-];
-let setupStep = 0;
-setupButton.hidden = false;
-setupButton.addEventListener("click", () => {
-  setupStep = (setupStep + 1) % setupSteps.length;
-  const step = setupSteps[setupStep];
-  mac.querySelector(".mac-screen").dataset.stage = step.stage;
-  mac.querySelector(".mac-greeting").textContent = step.title;
-  mac.querySelector(".mac-message").textContent = step.message;
-  setupButton.textContent = step.action + " →";
 });

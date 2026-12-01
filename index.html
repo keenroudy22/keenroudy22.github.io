@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://keenroudy.com/">
   <link rel="icon" href="./assets/photos/kinnon-portrait.jpg?v=square1" type="image/jpeg">
   <link rel="apple-touch-icon" href="./assets/photos/kinnon-portrait.jpg?v=square1">
-  <link rel="stylesheet" href="./styles.css?v=mac7">
+  <link rel="stylesheet" href="./styles.css?v=intro8">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kinnon Roudebush">
   <meta property="og:title" content="Kinnon Roudebush | IT Implementation &amp; Product Delivery">
@@ -37,27 +37,14 @@
   <main id="main">
     <section class="hero wrap" id="top" aria-labelledby="hero-heading">
       <div class="intro-copy">
-        <div class="byline"><div class="avatar"><img src="./assets/photos/kinnon-portrait.jpg?v=square1" width="512" height="512" alt="Kinnon Roudebush"></div><div><strong>Client Transition Engineer</strong><span>Harbor IT · Noblesville, IN</span></div></div>
+        <p class="home-location">Noblesville, Indiana</p>
         <h1 id="hero-heading">Kinnon<br>Roudebush<span>.</span></h1>
-        <p class="intro-text">I help businesses switch IT providers at Harbor IT. The tech I get especially excited about? Apple devices and mobile device management. I like figuring out what it takes for someone to open a new Mac and get straight to work.</p>
+        <p class="intro-text">I’m a dad of three, a golfer when I can get out, and the guy who’s still messing with tech after work. Apple devices and how they’re managed are two of my favorite things to dig into.</p>
+        <p class="home-role">I work at Harbor IT as a Client Transition Engineer.</p>
         <div class="actions"><a class="button primary" href="./assets/resume/Kinnon-Roudebush-Resume.pdf?v=16c738893ee07e88" download>Download résumé ↓</a><a class="intro-link" href="#approach">My work ↘</a></div>
       </div>
-      <figure class="mac-demo" aria-label="Interactive Mac setup demo">
-        <div class="mac-display">
-          <div class="mac-screen" data-stage="hello">
-            <div class="mac-glass" aria-hidden="true"></div>
-            <div class="mac-content" aria-live="polite">
-              <span class="mac-greeting" lang="en">hello</span>
-              <p class="mac-message">A fresh Mac.</p>
-            </div>
-          </div>
-        </div>
-        <div class="mac-foot" aria-hidden="true"></div>
-        <figcaption><strong>Mac setup playground</strong>
-          <p>Take a Mac from its first hello to a managed device.</p>
-          <button class="mac-action" type="button" hidden>Start setup <span aria-hidden="true">→</span></button>
-        </figcaption>
-      </figure>
+      <img class="home-photo" src="./assets/photos/kinnon-portrait.jpg?v=square1" width="512" height="512" alt="Kinnon Roudebush">
+
     </section>
     <div class="scope wrap" aria-label="Experience at a glance">
       <div><strong>7+ <span>years</span></strong><p>Hands-on IT experience</p></div>
@@ -65,19 +52,25 @@
       <div><strong>10–500 <span>users</span></strong><p>Client environments supported</p></div>
     </div>
     <section class="section wrap" id="approach" aria-labelledby="approach-heading">
-      <div class="section-intro"><p class="eyebrow">What I do</p><div><h2 id="approach-heading">How I onboard a client.</h2><p>New systems are only part of a successful transition. The people, documentation, and details have to be ready too.</p></div></div>
-      <div class="workflow">
-        <div class="workflow-tabs" aria-label="Client transition stages">
-          <button type="button" id="tab-discover" data-stage="discover" class="active">Discovery</button>
-          <button type="button" id="tab-deploy" data-stage="deploy">Deployment</button>
-          <button type="button" id="tab-handoff" data-stage="handoff">Handoff</button>
+      <div class="section-intro"><p class="eyebrow">What I do</p><div><h2 id="approach-heading">How I onboard a client.</h2><p>When a client switches IT providers, I review what they have, coordinate the rollout, and check what’s ready for support. Here’s a small example of the kind of detail that matters at handoff.</p></div></div>
+      <article class="case-study" aria-labelledby="case-title">
+        <div class="case-file">
+          <p class="case-label">Sample onboarding review</p>
+          <h3 id="case-title">One Mac hasn’t checked in.</h3>
+          <p>The client inventory lists three Macs. Two have reported in to device management since enrollment. The third still needs a closer look.</p>
+          <div class="device-list" aria-label="Sample device inventory">
+            <div><span>MacBook Air · 01</span><span>Checked in</span></div>
+            <div><span>Mac mini · 02</span><span>Checked in</span></div>
+            <div><span>MacBook Pro · 03</span><strong>Awaiting check-in</strong></div>
+          </div>
         </div>
-        <div class="workflow-panels">
-          <article id="panel-discover" class="workflow-panel"><span class="small-label">Discovery &amp; planning</span><h3>Start with the full picture.</h3><p>I review users, networks, cloud services, security, backups, and vendors. Then I turn the findings into an implementation plan with clear dependencies and next steps.</p><ul class="tags"><li>Technical discovery</li><li>Environment reviews</li><li>Documentation</li></ul></article>
-          <article id="panel-deploy" class="workflow-panel"><span class="small-label">Implementation &amp; coordination</span><h3>Keep the work connected.</h3><p>I deploy and validate the managed-services toolset while coordinating engineers, vendors, and client expectations. I work through issues with the security, network, cloud, and support teams.</p><ul class="tags"><li>Endpoint &amp; identity</li><li>Networking &amp; backup</li><li>Client communication</li></ul></article>
-          <article id="panel-handoff" class="workflow-panel"><span class="small-label">Quality assurance &amp; support</span><h3>Check the details before handoff.</h3><p>I review deployments for security gaps, unsupported configurations, and missing documentation. I also maintain the checklists and SOPs that help the support team take ownership.</p><ul class="tags"><li>Final technical review</li><li>SOPs &amp; checklists</li><li>Support handoff</li></ul></article>
+        <div class="case-review">
+          <h4>Before I hand it over</h4>
+          <details><summary>Check the enrollment record</summary><p>The serial number matches the client inventory, and the Mac is assigned to the right organization. Assignment alone doesn’t tell me the device received its settings.</p></details>
+          <details><summary>Check the device with the user</summary><p>In this example, the user closed the lid during setup. I’d have them reconnect to Wi-Fi and finish enrollment, then look for a fresh check-in and a report that the work profile is installed.</p></details>
+          <details><summary>Read the handoff note</summary><p class="handoff-note">MacBook Pro · 03 — Enrollment completed with the user. Device checked in and reported the work profile installed. All three Macs are accounted for.</p></details>
         </div>
-      </div>
+      </article>
       <div class="tool-lines"><p><span>Daily work</span> Microsoft 365 · Intune · Active Directory · Endpoint security</p><p><span>Infrastructure</span> Fortinet · Meraki · UniFi · VPNs · Backup &amp; recovery</p></div>
     </section>
     <section class="project-section section" id="work" aria-labelledby="work-heading">
@@ -128,6 +121,6 @@
     <section class="contact-section section wrap" id="contact" aria-labelledby="contact-heading"><p class="eyebrow">Get in touch</p><h2 id="contact-heading">Let’s talk technology.<br><span class="muted">Or what comes next.</span></h2><p>If you’re hiring for IT implementation, client onboarding, or service delivery, I’d be happy to talk.</p><div class="contact-row"><a class="email-link" href="mailto:kar@keenroudy.com">kar@keenroudy.com</a><button class="copy-email" type="button" hidden>Copy email</button><span id="copy-status" role="status" aria-live="polite"></span></div><div class="contact-links"><a href="https://www.linkedin.com/in/kinnonroudebush" target="_blank" rel="noopener">LinkedIn</a><a href="./assets/resume/Kinnon-Roudebush-Resume.pdf?v=16c738893ee07e88" download>Download resume</a></div></section>
   </main>
   <footer class="wrap footer"><a class="brand" href="#top"><span>Kinnon Roudebush</span></a><p>© <span id="year">2026</span> · Noblesville, Indiana</p><a href="#top">Back to top</a></footer>
-  <script src="./script.js?v=mac7" defer></script>
+  <script src="./script.js?v=intro8" defer></script>
 </body>
 </html>

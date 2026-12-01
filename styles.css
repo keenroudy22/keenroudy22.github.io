@@ -146,35 +146,30 @@ body { overflow-x: clip; }
   .featured-project .range { max-width: 480px; }
 }
 
-.mac-demo { align-self: center; justify-self: center; width: min(96%, 535px); margin: 0; }
-.mac-display {
-  position: relative; padding: 7px; background: #191c24; border: 1px solid #96a4ac;
-  border-radius: 18px 18px 5px 5px; box-shadow: 0 18px 40px #07141b50;
+
+.hero { grid-template-columns: 1.25fr .75fr; gap: clamp(2rem,6vw,6rem); align-items: center; }
+.home-location, .case-label { color: #efb68e; font: .9rem Consolas,monospace; }
+.home-location { margin-bottom: 1.2rem; }
+.home-role { margin-top: .85rem; color: #d7e1d8; }
+.home-photo { width: min(100%,365px); height: auto; border-radius: 50%; justify-self: center; box-shadow: 0 0 0 1px #a2b7ba55, 0 22px 65px #09171c55; }
+.case-study { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem,6vw,6rem); padding-block: 2rem; border-block: 1px solid var(--line); }
+.case-study h3 { margin: .65rem 0 .9rem; font-size: clamp(1.65rem,3vw,2.4rem); }
+.case-study p:not(.case-label) { line-height: 1.65; }
+.device-list { margin-top: 1.3rem; font-size: .9rem; }
+.device-list > div { display: flex; justify-content: space-between; gap: .7rem; padding: .65rem 0; border-bottom: 1px solid var(--line); }
+.device-list span + span { color: #b0d4c6; }
+.device-list strong { color: #ffc393; font-weight: 500; }
+.case-review h4 { font-size: 1.15rem; margin-bottom: .7rem; }
+.case-review details { border-bottom: 1px solid var(--line); }
+.case-review summary { cursor: pointer; padding: .9rem 0; font-weight: 500; }
+.case-review details[open] summary { color: #ffc393; }
+.case-review details p { padding: 0 0 1rem; }
+.case-review .handoff-note { border-left: 2px solid #8bb4a7; padding: 0 0 0 1rem; margin-bottom: 1rem; }
+@media(max-width:760px) {
+  .hero { display: grid; grid-template-columns: 1fr; gap: 0; position: relative; }
+  .home-photo { position: absolute; top: 2.2rem; right: 0; width: clamp(112px,22vw,148px); }
+  .home-location { margin-bottom: .8rem; }
+  .hero h1 { font-size: clamp(2.25rem,7.7vw,3.6rem); padding-right: clamp(115px,23vw,154px); }
+  .hero .intro-text { margin-top: 2rem; }
+  .case-study { grid-template-columns: 1fr; }
 }
-.mac-screen {
-  position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 1.58;
-  display: grid; place-items: center; border-radius: 11px 11px 2px 2px;
-  background: linear-gradient(132deg,#262450,#55468d 43%,#ef987e 76%,#f9be8c);
-}
-.mac-glass, .mac-glass::before, .mac-glass::after {
-  position: absolute; content: ""; pointer-events: none; z-index: -1;
-  width: 135%; height: 85%; left: -30%; top: 49%; border-radius: 50%;
-  background: linear-gradient(155deg,#ffb696,#f18498 38%,#554a8a 75%); transform: rotate(-29deg);
-  box-shadow: inset 0 2px 4px #ffddc788;
-}
-.mac-glass::before { width: 112%; height: 90%; top: 30%; left: 6%; transform: rotate(11deg); background: linear-gradient(140deg,#b7bbfb,#6866ae 45%,#273759); }
-.mac-glass::after { top: 71%; left: 28%; background: #34456a; }
-.mac-screen[data-stage="ready"] { background: linear-gradient(135deg,#1d4556,#527e80 50%,#c7a783); }
-.mac-content { text-align: center; padding: 1rem; border-radius: 12px; color: white; text-shadow: 0 2px 12px #30284f; }
-.mac-greeting { display: block; font: italic clamp(4rem,8vw,7.5rem)/1 Georgia,serif; letter-spacing: -.085em; }
-.mac-screen:not([data-stage="hello"]) .mac-greeting { font: 600 clamp(1.65rem,3.6vw,3.2rem)/1.1 "Segoe UI",sans-serif; letter-spacing: -.04em; }
-.mac-screen:not([data-stage="hello"]) .mac-content { background: #22253bdc; margin-inline: 1rem; }
-.mac-message { color: white; font-size: 1rem; margin: .6rem auto 0; max-width: 32ch; }
-.mac-foot { height: 9px; margin-inline: -2%; border-radius: 2px 2px 60% 60%; background: linear-gradient(#c8cdd2,#73818d); }
-.mac-demo figcaption { padding: 1.25rem 0 0; text-align: center; }
-.mac-demo figcaption strong { font-size: 1.2rem; }
-.mac-demo figcaption p { color: #d3e0df; margin: .3rem 0 .6rem; }
-.mac-action { padding: .55rem 1rem; background: #faaf82; color: #1e2528; border: 0; border-radius: 6px; font-weight: 600; }
-.mac-action:hover { background: #ffd0ad; }
-@media(max-width:760px) { .mac-demo { margin-top: 1.2rem; } }
-@media(max-width:400px) { .mac-screen { min-height: 205px; } .mac-screen:not([data-stage="hello"]) .mac-content { margin-inline: .4rem; padding: .7rem; } }
