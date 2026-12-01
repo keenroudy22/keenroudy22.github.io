@@ -16,3 +16,81 @@
 /* Progressive enhancement controls appear only when available. */
 html:not(.js) .workflow-tabs{display:none}
 @media(max-width:560px){.location{max-width:none;display:block}.location>span:not(.location-divider){display:block}.location>span+span{margin-top:3px}}
+
+/* A warm paper introduction and a full-bleed product study. */
+:root {
+  --bg: #191b19;
+  --surface: #242724;
+  --text: #f6f4eb;
+  --muted: #bbbdb4;
+  --accent: #ffac78;
+  --blue: #ffb087;
+  --line: #41453e;
+}
+.site-header { background: #191b19; }
+.header-inner { height: 68px; }
+main { background: linear-gradient(#f2f0e7 0 0) top / 100% var(--intro-height, 0px) no-repeat; }
+.hero {
+  position: relative;
+  isolation: isolate;
+  grid-template-columns: 1.08fr 1fr;
+  gap: clamp(38px, 6vw, 90px);
+  padding-block: clamp(40px, 5vw, 78px);
+  color: #20251f;
+}
+.hero::before {
+  position: absolute;
+  content: "";
+  inset: 0 calc((100% - 100vw + 18px) / 2 - 9px);
+  background: #f2f0e7;
+  z-index: -1;
+}
+body { overflow-x: clip; }
+.byline { display: flex; align-items: center; gap: 13px; margin-bottom: 28px; }
+.avatar { width: 58px; height: 58px; border-radius: 50%; overflow: hidden; background: #dad9cf; }
+.avatar img { width: 175%; max-width: none; height: auto; transform: translate(-32%, -13%); }
+.byline strong, .byline span { display: block; }
+.byline strong { font-size: .98rem; }
+.byline span { font-size: .81rem; color: #575f54; }
+.hero h1 { font-size: clamp(3rem, 5.1vw, 5rem); line-height: 1.015; letter-spacing: -.061em; font-weight: 610; }
+.hero h1 em { font-family: Georgia, serif; font-weight: 400; color: #38523f; }
+.intro-text { color: #425043; max-width: 49ch; line-height: 1.65; margin-top: 24px; }
+.hero .actions { gap: 24px; margin-top: 26px; }
+.primary { background: #ffb087; border-color: #ffb087; color: #282117; }
+.primary:hover { background: #ffc6a9; border-color: #ffc6a9; }
+.intro-link { font-size: .94rem; font-weight: 600; }
+.project-cover { display: grid; grid-template-rows: 1fr auto; align-self: stretch; min-height: 410px; border-radius: 12px; overflow: hidden; text-decoration: none; background: #233e2e; }
+.cover-art { position: relative; overflow: hidden; min-height: 275px; background: radial-gradient(ellipse at 68% 5%,#8aa27a,#546f50 55%,#384f39); }
+.cover-orbits { position: absolute; inset: -65%; transform: rotate(-28deg); background: repeating-radial-gradient(ellipse at 45% 100%,transparent 0 24px,#e5efd044 25px,transparent 26px 38px); }
+.phone-crop { position: absolute; width: clamp(158px, 15vw, 218px); aspect-ratio: 255 / 533; left: 50%; top: 22px; transform: translateX(-50%) rotate(9deg); overflow: hidden; border-radius: 12% / 6%; box-shadow: 10px 18px 24px #15291866; }
+.phone-crop img { position: absolute; width: 173.73%; max-width: none; height: auto; left: -38.43%; top: -51.59%; }
+.cover-caption { padding: 21px 26px; display: flex; justify-content: space-between; align-items: center; background: #1f3327; color: #faf6eb; }
+.cover-caption span { display: block; font: .76rem Consolas, monospace; color: #d0d8bc; }
+.cover-caption strong { font-size: clamp(1.8rem,3vw,2.7rem); line-height: 1.2; letter-spacing: -.05em; }
+.cover-caption p { color: #d2dacb; font-size: .86rem; }
+.cover-caption i { font: 1.5rem sans-serif; border: 1px solid #86957d; border-radius: 50%; padding: 6px 10px; }
+.project-cover:hover .cover-caption i { background: #e1e9d9; color: #203124; }
+.scope { padding-block: 26px; }
+.project-section,.featured-project { background: #222722; }
+.app-preview { background: #334739; }
+.workflow-tabs button.active,.tags li { background: #343d32; color: #e3eadc; }
+.about-section { background: #efede3; }
+@media(max-width:760px) {
+  .hero { grid-template-columns: 1fr; gap: 30px; }
+  .intro-text { max-width: 55ch; }
+  .project-cover { min-height: 0; grid-template-columns: 42% 1fr; grid-template-rows: auto; }
+  .cover-art { min-height: 175px; }
+  .phone-crop { width: 120px; top: 13px; }
+  .cover-caption { padding: 18px; gap: 10px; }
+}
+@media(max-width:560px) {
+  .header-inner { height: auto; min-height: 62px; }
+  .hero { padding-block: 32px; }
+  .byline { margin-bottom: 22px; }
+  .hero h1 { font-size: clamp(2.7rem,10vw,3.5rem); }
+  .cover-caption { display: block; padding: 16px 12px; }
+  .cover-caption i { display: inline-block; margin-top: 8px; padding: 0 6px; font-size: 1rem; }
+  .cover-caption strong { font-size: 1.55rem; }
+  .cover-caption p { font-size: .78rem; }
+}
+@media print { .project-cover { display: none; } }
