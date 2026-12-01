@@ -80,3 +80,21 @@ terrain.addEventListener("click", event => {
   const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
   aimAt(Math.max(18, Math.min(502, point.x)), Math.max(18, Math.min(442, point.y)));
 });
+
+const networkLab = document.querySelector(".signal-lab");
+const layerControls = networkLab.querySelector(".layer-controls");
+const layerNotes = {
+  wifi: "An access point connects wireless devices to the local network.",
+  switch: "A switch carries traffic between wired devices on the same local network.",
+  gateway: "The gateway routes traffic from the local network to other networks, including the internet."
+};
+layerControls.hidden = false;
+layerControls.addEventListener("click", event => {
+  const selected = event.target.closest("button[data-layer]");
+  if (!selected) return;
+  networkLab.dataset.layer = selected.dataset.layer;
+  networkLab.querySelector(".layer-note").textContent = layerNotes[selected.dataset.layer];
+  layerControls.querySelectorAll("button").forEach(button => {
+    button.setAttribute("aria-pressed", String(button === selected));
+  });
+});
