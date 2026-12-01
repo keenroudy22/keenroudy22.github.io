@@ -29,7 +29,6 @@ html:not(.js) .workflow-tabs{display:none}
 }
 .site-header { background: #191b19; }
 .header-inner { height: 68px; }
-main { background: linear-gradient(#f2f0e7 0 0) top / 100% var(--intro-height, 0px) no-repeat; }
 .hero {
   position: relative;
   isolation: isolate;
@@ -48,7 +47,7 @@ main { background: linear-gradient(#f2f0e7 0 0) top / 100% var(--intro-height, 0
 body { overflow-x: clip; }
 .byline { display: flex; align-items: center; gap: 13px; margin-bottom: 28px; }
 .avatar { width: 58px; height: 58px; border-radius: 50%; overflow: hidden; background: #dad9cf; }
-.avatar img { width: 175%; max-width: none; height: auto; transform: translate(-32%, -13%); }
+.avatar img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; }
 .byline strong, .byline span { display: block; }
 .byline strong { font-size: .98rem; }
 .byline span { font-size: .81rem; color: #575f54; }
