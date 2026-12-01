@@ -161,24 +161,14 @@ body { overflow-x: clip; }
 }
 
 .tools-title { margin-bottom: 1.5rem; }
-.tool-family { --logo-size: 44px; display: grid; grid-template-columns: minmax(150px, .8fr) 3fr; align-items: baseline; gap: 1.5rem; border-top: 1px solid var(--line); padding: 1.2rem 0; }
+.tool-family { --logo-size: 44px; display: grid; grid-template-columns: minmax(150px, .8fr) 3fr; align-items: center; gap: 1.5rem; border-top: 1px solid var(--line); padding: 1.2rem 0; }
 .tool-family h3 { font-size: 1rem; color: #cbd2c8; }
-.device-tools h3 { color: #ffb087; }
 .tool-family ul { display: flex; flex-wrap: wrap; gap: .85rem 1.65rem; list-style: none; margin: 0; padding: 0; }
 .tool-family li { display: inline-flex; align-items: center; gap: .55rem; line-height: 1.3; font-size: .98rem; }
-.brand-mark, .intune-mark { display: inline-block; width: var(--logo-size); height: var(--logo-size); flex: none; border-radius: 9px; background-color: #f6f5ef; }
-.brand-mark { background-image: url("./assets/tools/brands.webp"); background-size: auto var(--logo-size); background-position: calc(-1 * var(--mark) * var(--logo-size)) center; }
-.intune-mark { padding: 5px; object-fit: contain; }
+.brand-mark, .tool-icon { display: inline-block; width: var(--logo-size); height: var(--logo-size); flex: none; border-radius: 9px; background-color: #f6f5ef; }
+.brand-mark { background-image: url("./assets/tools/brands.webp?v=2"); background-size: auto var(--logo-size); background-position: calc(-1 * var(--mark) * var(--logo-size)) center; }
+.tool-icon { padding: 5px; object-fit: contain; }
 @media(max-width:760px) {
   .tool-family { grid-template-columns: 1fr; gap: .8rem; }
   .tool-family ul { gap: .85rem 1.25rem; }
-}
-
-.device-tools { --logo-size: 68px; align-items: center; padding-block: 1.65rem; }
-.device-tools li { gap: .8rem; font-size: 1.15rem; font-weight: 600; }
-.device-tools .intune-mark { padding: 8px; }
-@media(max-width:760px) {
-  .device-tools ul { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .6rem; }
-  .device-tools li { flex-direction: column; text-align: center; gap: .55rem; font-size: 1rem; }
-  .device-tools { --logo-size: 60px; }
 }
