@@ -148,28 +148,20 @@ body { overflow-x: clip; }
 
 
 .hero { grid-template-columns: 1.25fr .75fr; gap: clamp(2rem,6vw,6rem); align-items: center; }
-.home-location, .case-label { color: #efb68e; font: .9rem Consolas,monospace; }
+.home-location { color: #efb68e; font: .9rem Consolas,monospace; }
 .home-location { margin-bottom: 1.2rem; }
 .home-role { margin-top: .85rem; color: #d7e1d8; }
 .home-photo { width: min(100%,365px); height: auto; border-radius: 50%; justify-self: center; box-shadow: 0 0 0 1px #a2b7ba55, 0 22px 65px #09171c55; }
-.case-study { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem,6vw,6rem); padding-block: 2rem; border-block: 1px solid var(--line); }
-.case-study h3 { margin: .65rem 0 .9rem; font-size: clamp(1.65rem,3vw,2.4rem); }
-.case-study p:not(.case-label) { line-height: 1.65; }
-.device-list { margin-top: 1.3rem; font-size: .9rem; }
-.device-list > div { display: flex; justify-content: space-between; gap: .7rem; padding: .65rem 0; border-bottom: 1px solid var(--line); }
-.device-list span + span { color: #b0d4c6; }
-.device-list strong { color: #ffc393; font-weight: 500; }
-.case-review h4 { font-size: 1.15rem; margin-bottom: .7rem; }
-.case-review details { border-bottom: 1px solid var(--line); }
-.case-review summary { cursor: pointer; padding: .9rem 0; font-weight: 500; }
-.case-review details[open] summary { color: #ffc393; }
-.case-review details p { padding: 0 0 1rem; }
-.case-review .handoff-note { border-left: 2px solid #8bb4a7; padding: 0 0 0 1rem; margin-bottom: 1rem; }
+.tools-intro { margin-bottom: 2rem; }
+.toolkit { margin: 0; }
+.toolkit > div { display: grid; grid-template-columns: minmax(12rem, 1fr) 2fr; gap: 2rem; border-top: 1px solid var(--line); padding: 1.25rem 0; }
+.toolkit dt { color: var(--text); font-weight: 600; }
+.toolkit dd { color: var(--muted); max-width: 65ch; margin: 0; line-height: 1.7; }
 @media(max-width:760px) {
   .hero { display: grid; grid-template-columns: 1fr; gap: 0; position: relative; }
   .home-photo { position: absolute; top: 2.2rem; right: 0; width: clamp(112px,22vw,148px); }
   .home-location { margin-bottom: .8rem; }
   .hero h1 { font-size: clamp(2.25rem,7.7vw,3.6rem); padding-right: clamp(115px,23vw,154px); }
   .hero .intro-text { margin-top: 2rem; }
-  .case-study { grid-template-columns: 1fr; }
+  .toolkit > div { grid-template-columns: 1fr; gap: .4rem; }
 }
