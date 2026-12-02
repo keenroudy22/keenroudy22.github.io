@@ -101,7 +101,7 @@ body { overflow-x: clip; }
 .hero h1 span { color: #ffab70; }
 .byline { margin-bottom: 1.3rem; }
 .byline span { color: #b7cec1; }
-.intro-text { color: #d7e1d8; max-width: 46ch; }
+.intro-text, .home-role { color: #d7e1d8; max-width: 49ch; line-height: 1.65; }
 .intro-text a, .intro-link { color: #f5e1be; }
 .range { position: relative; align-self: center; isolation: isolate; }
 .terrain { display: block; width: 100%; overflow: visible; }
@@ -150,7 +150,7 @@ body { overflow-x: clip; }
 .hero { grid-template-columns: 1.25fr .75fr; gap: clamp(2rem,6vw,6rem); align-items: center; }
 .home-location { color: #efb68e; font: .9rem Consolas,monospace; }
 .home-location { margin-bottom: 1.2rem; }
-.home-role { margin-top: .85rem; color: #d7e1d8; }
+.home-role { margin-top: .85rem; }
 .home-photo { width: min(100%,365px); height: auto; border-radius: 50%; justify-self: center; box-shadow: 0 0 0 1px #a2b7ba55, 0 22px 65px #09171c55; }
 @media(max-width:760px) {
   .hero { display: grid; grid-template-columns: 1fr; gap: 0; position: relative; }
