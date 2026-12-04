@@ -177,3 +177,13 @@ body { overflow-x: clip; }
 .extra-mark { background-image: url("./assets/tools/daily-platforms.webp"); }
 
 .veeam-wordmark { padding: 0; }
+
+.work-heading { margin-bottom: 2rem; }
+.rook-project { display: grid; grid-template-columns: 1fr 1.08fr; gap: clamp(2rem,5vw,4rem); align-items: center; padding: 1.5rem 0 3rem; border-bottom: 1px solid var(--line); margin-bottom: 2rem; }
+.rook-project h3 { font-size: clamp(2rem,4vw,3.2rem); margin: .5rem 0 1rem; letter-spacing: -.045em; }
+.rook-project p + p { margin-top: .85rem; }
+.rook-project .text-link { display: inline-block; margin-top: 1.1rem; }
+.rook-project figure { margin: 0; min-width: 0; }
+.rook-project img { display: block; width: 100%; height: auto; }
+.rook-project figcaption { margin-top: .6rem; color: var(--muted); font-size: .85rem; }
+@media(max-width:760px) { .rook-project { grid-template-columns: 1fr; gap: 1.4rem; } }
