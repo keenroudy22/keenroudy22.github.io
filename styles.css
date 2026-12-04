@@ -205,3 +205,21 @@ body { overflow-x: clip; }
 #rook-findings { margin: .6rem 0 0; padding-left: 1.15rem; font-size: .9rem; line-height: 1.45; }
 #rook-findings li + li { margin-top: .4rem; }
 @media(max-width:800px) { .rook-project { grid-template-columns: 1fr; } }
+
+.rook-band, .golf-band, .experiments-band { padding-block: clamp(3.5rem, 7vw, 6.5rem); }
+.rook-band { background: #e9e2d8; color: #312930; }
+.rook-band .work-heading { color: #65595c; font: 600 1rem/1.4 system-ui, sans-serif; margin-bottom: 1.5rem; }
+.rook-band .rook-project { margin: 0; border: 0; padding: 0; }
+.rook-project > div:first-child p { color: #473d42; }
+.rook-project > div:first-child .small-label, .rook-project .text-link { color: #723e30; }
+.rook-band .rook-demo { background: #fbf6ef; box-shadow: 0 2px 0 #be9984, 0 10px 36px #46363816; }
+.rook-project h3, .project-copy h3 { font-size: clamp(2.5rem, 5vw, 4.5rem); }
+.golf-band { background: #122e29; }
+.golf-band .project-copy { padding: 0; }
+.golf-band .featured-project { gap: clamp(2rem, 5vw, 5rem); overflow: visible; }
+.experiments-band .experiments-heading { margin-top: 0; }
+@media(min-width: 761px) {
+  .golf-band .featured-project { grid-template-areas: "range copy"; }
+  .golf-band .range { grid-area: range; }
+  .golf-band .project-copy { grid-area: copy; }
+}
