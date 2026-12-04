@@ -183,7 +183,25 @@ body { overflow-x: clip; }
 .rook-project h3 { font-size: clamp(2rem,4vw,3.2rem); margin: .5rem 0 1rem; letter-spacing: -.045em; }
 .rook-project p + p { margin-top: .85rem; }
 .rook-project .text-link { display: inline-block; margin-top: 1.1rem; }
-.rook-project figure { margin: 0; min-width: 0; }
-.rook-project img { display: block; width: 100%; height: auto; }
-.rook-project figcaption { margin-top: .6rem; color: var(--muted); font-size: .85rem; }
-@media(max-width:760px) { .rook-project { grid-template-columns: 1fr; gap: 1.4rem; } }
+.project-section { background: #191b20; }
+.rook-project { grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); padding-bottom: clamp(3rem,6vw,6rem); }
+.rook-project .small-label, .rook-project .text-link { color: #e2b49a; }
+.rook-demo { min-width: 0; background: #f2ebe1; color: #29232a; padding: clamp(1rem,3vw,2rem); border-radius: 5px; box-shadow: inset 0 3px #c78965; }
+.rook-demo h4 { font-family: Georgia, serif; font-size: clamp(1.6rem,3vw,2.35rem); letter-spacing: -.04em; }
+.rook-demo p { color: #554c50; margin: .4rem 0 1rem; line-height: 1.45; }
+.rook-demo table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.rook-demo th { font: 600 clamp(.68rem,1vw,.8rem)/1.25 system-ui,sans-serif; padding: .35rem .15rem; }
+.rook-demo tbody th { text-align: left; }
+.rook-demo td { padding: 0; background: #e2d4c6; }
+.rook-demo tr:nth-child(odd) td:nth-child(odd), .rook-demo tr:nth-child(even) td:nth-child(even) { background: #cfbcae; }
+.rook-demo td button { width: 100%; height: clamp(44px,4vw,58px); border: 1px solid #f2ebe1; background: transparent; color: #473b4c; display: grid; place-items: center; font: bold 1.15rem/1 system-ui,sans-serif; }
+.rook-demo td button[data-state="clear"] { background: #655c70; color: #fff; }
+.rook-demo td button[data-state="gap"] { background: #963c2c; color: white; }
+.rook-demo td button.has-rook { font: 2.3rem/1 Georgia,serif; box-shadow: inset 0 0 0 3px #f5c386; }
+.rook-demo button:hover { filter: brightness(.91); }
+.rook-demo button:focus-visible { outline: 3px solid #201125; outline-offset: -4px; }
+.rook-summary { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding-top: .85rem; font: 600 .82rem/1.4 system-ui,sans-serif; }
+.rook-summary button { color: inherit; background: transparent; border: 0; text-decoration: underline; padding: .4rem; }
+#rook-findings { margin: .6rem 0 0; padding-left: 1.15rem; font-size: .9rem; line-height: 1.45; }
+#rook-findings li + li { margin-top: .4rem; }
+@media(max-width:800px) { .rook-project { grid-template-columns: 1fr; } }
