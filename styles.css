@@ -178,7 +178,6 @@ body { overflow-x: clip; }
 
 .veeam-wordmark { padding: 0; }
 
-.work-heading { margin-bottom: 2rem; }
 .rook-project { display: grid; grid-template-columns: 1fr 1.08fr; gap: clamp(2rem,5vw,4rem); align-items: center; padding: 1.5rem 0 3rem; border-bottom: 1px solid var(--line); margin-bottom: 2rem; }
 .rook-project h3 { font-size: clamp(2rem,4vw,3.2rem); margin: .5rem 0 1rem; letter-spacing: -.045em; }
 .rook-project p + p { margin-top: .85rem; }
@@ -208,7 +207,6 @@ body { overflow-x: clip; }
 
 .rook-band, .golf-band, .experiments-band { padding-block: clamp(3.5rem, 7vw, 6.5rem); }
 .rook-band { background: #e9e2d8; color: #312930; }
-.rook-band .work-heading { color: #65595c; font: 600 1rem/1.4 system-ui, sans-serif; margin-bottom: 1.5rem; }
 .rook-band .rook-project { margin: 0; border: 0; padding: 0; }
 .rook-project > div:first-child p { color: #473d42; }
 .rook-project > div:first-child .small-label, .rook-project .text-link { color: #723e30; }
@@ -223,3 +221,9 @@ body { overflow-x: clip; }
   .golf-band .range { grid-area: range; }
   .golf-band .project-copy { grid-area: copy; }
 }
+.projects-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1rem 2rem; padding-block: clamp(2rem, 4vw, 4rem); }
+.projects-header nav { display: flex; flex-wrap: wrap; gap: .65rem 1.4rem; }
+.projects-header a { color: var(--muted); font-size: .94rem; text-decoration-thickness: 1px; }
+.projects-header a:hover { color: var(--accent); }
+.project-title { display: flex; align-items: center; gap: .28em; }
+.project-title img { width: .9em; height: .9em; flex: none; border-radius: .1em; }

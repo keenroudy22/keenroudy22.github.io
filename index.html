@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://keenroudy.com/">
   <link rel="icon" href="./assets/photos/kinnon-portrait.jpg?v=square1" type="image/jpeg">
   <link rel="apple-touch-icon" href="./assets/photos/kinnon-portrait.jpg?v=square1">
-  <link rel="stylesheet" href="./styles.css?v=project-bands22">
+  <link rel="stylesheet" href="./styles.css?v=projects23">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kinnon Roudebush">
   <meta property="og:title" content="Kinnon Roudebush | IT Implementation &amp; Product Delivery">
@@ -28,7 +28,7 @@
     <div class="header-inner wrap">
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" aria-label="Main navigation">
-        <a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a>
+        <a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">About</a>
         <a class="nav-contact" href="#contact">Get in touch</a>
       </nav>
     </div>
@@ -125,13 +125,16 @@
       </div>
     </section>
     <section class="project-section" id="work" aria-labelledby="work-heading">
+      <header class="projects-header wrap">
+        <h2 id="work-heading">Projects</h2>
+        <nav aria-label="Project shortcuts"><a href="#rolloutrook">RolloutRook</a><a href="#mygolflinks">MyGolfLinks</a><a href="#experiments">Smaller experiments</a></nav>
+      </header>
       <div class="rook-band">
         <div class="wrap">
-        <h2 id="work-heading" class="work-heading">Selected work</h2>
         <article class="rook-project" id="rolloutrook" aria-labelledby="rook-title">
           <div>
             <p class="small-label">Personal project · In development</p>
-            <h3 id="rook-title">RolloutRook</h3>
+            <h3 id="rook-title" class="project-title"><img src="./assets/projects/rolloutrook.svg" width="48" height="48" alt="">RolloutRook</h3>
             <p>One question I want answered before I hand a client over to support is “Did we miss a machine?” A backup console can show every job succeeded while a server that never got a job is missing from the list entirely.</p>
             <p>I like finding a better way to do the repetitive parts of onboarding. Comparing the same computer names across a handful of tabs is exactly the kind of thing I’d rather teach a tool to do. That’s why I’m building RolloutRook.</p>
             <p>The chessboard is how I picture that check. Read across and you see what’s installed on one computer. Read down and you see which computers a tool knows about. I want the next person supporting that client to know exactly what still needs attention.</p>
@@ -152,7 +155,7 @@
       </div>
       <div class="golf-band">
         <article class="featured-project wrap" id="mygolflinks" aria-labelledby="golf-title">
-          <div class="project-copy"><div class="project-topline"><span class="project-category">Golf technology</span><span class="small-label">Available on iPhone</span></div><h3 id="golf-title">MyGolfLinks</h3><p class="project-role">Cofounder · Product &amp; Technical Lead</p><p class="project-description">A golf platform for players, courses, and partners. The player app brings GPS distances, scoring, and the social side of golf into one place.</p>
+          <div class="project-copy"><div class="project-topline"><span class="project-category">Golf technology</span><span class="small-label">Available on iPhone</span></div><h3 id="golf-title" class="project-title"><img src="./assets/projects/mygolflinks.svg" width="48" height="48" alt="">MyGolfLinks</h3><p class="project-role">Cofounder · Product &amp; Technical Lead</p><p class="project-description">A golf platform for players, courses, and partners. The player app brings GPS distances, scoring, and the social side of golf into one place.</p>
             <div class="project-contribution"><h4>My part in it</h4><p>I turn product ideas into requirements, plan data workflows and permissions, coordinate development, and test features before release. I also document issues and set priorities for what comes next.</p></div>
             <ul class="tags project-tags" aria-label="MyGolfLinks platform tools"><li>React Native</li><li>Cloudflare Workers</li><li>Supabase</li><li>Stripe</li><li>GitHub</li><li>REST APIs</li></ul>
             <div class="actions"><a class="button primary" href="https://mygolflinks.com/" target="_blank" rel="noopener">Visit MyGolfLinks</a><a class="text-link" href="https://apps.apple.com/us/app/mygolflinks/id6787204431" target="_blank" rel="noopener">View on the App Store</a></div>
@@ -175,7 +178,7 @@
       </div>
         </article>
       </div>
-      <div class="experiments-band wrap">
+      <div class="experiments-band wrap" id="experiments">
         <div class="experiments-heading"><h3>A few smaller experiments</h3><p>Things I’ve made out of curiosity. Try them out.</p></div>
         <div class="experiment-list">
           <a class="experiment" href="https://keenroudy.com/NFLlottery/" target="_blank" rel="noopener"><span class="experiment-icon" aria-hidden="true">{ }</span><div><h4>NFL Lottery Draft</h4><p>An eight-player snake draft for picking NFL teams.</p></div><span class="experiment-kind">Browser tool</span><span class="experiment-action">Open project</span></a>
